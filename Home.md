@@ -36,3 +36,11 @@ Center Graph to panel
 Display a grip into panel
 #### Zoom
 Adjsut, extend or reduce Graph in percent in panel
+#### Lock
+Cells and text can't be moved, move cell or other don't modify original Graph/Xml source
+
+## Mapping tab
+In this tab, Metric values and colors can be displayed in Graph. 
+One rule define how to display values and color by series.
+
+### Mapping Helper 
