@@ -1,2 +1,2 @@
 # Grafana Flowcharting (GF)
-Go to https://genty.github.io/flowcharting-repository/ for documentation
+Go to https://algenty.github.io/flowcharting-repository/ for documentation
